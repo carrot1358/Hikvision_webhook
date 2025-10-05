@@ -1,0 +1,2 @@
+# This file ensures the logs directory is preserved in git
+# Raw webhook log files will be saved here as JSON files
